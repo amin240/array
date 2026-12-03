@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="arrasy/arrasy.csproj" />
+  <Project Path="class1/class1.csproj" />
+  <Project Path="classes2/classes2.csproj" Id="975c9ba1-d864-4826-ac7b-3878f52fe299" />
+  <Project Path="EMPLOOYEE/EMPLOOYEE.csproj" Id="b83d31c3-1129-44a1-9130-6a1939ec1703" />
+  <Project Path="interface methood/interface methood.csproj" Id="8d9da7f0-5a4f-496d-9946-c21210a56646" />
+  <Project Path="loop/loop.csproj" />
+  <Project Path="method/method.csproj" />
+  <Project Path="methoed1/methoed1.csproj" />
+  <Project Path="shap1/shap1.csproj" Id="2ebdb88f-978b-4680-ad18-5ebaf21453b7" />
+  <Project Path="trim/trim.csproj" />
+</Solution>
